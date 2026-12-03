@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dukes &amp; Hidden Hearts — Regency Romance Audio Stories</title>
+  <meta name="description" content="Listen to original 19th-century Regency romance audio stories from Dukes & Hidden Hearts. Full-length bedtime audiobooks with read-along scripts, sleep timer, and YouTube editions." />
+  <link rel="icon" type="image/png" href="assets/brand/logo.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Dukes & Hidden Hearts Home">
+        <img src="assets/brand/logo.png?v=2" alt="Dukes & Hidden Hearts Crest" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Dukes &amp; Hidden Hearts</span>
+          <span class="brand-sub">Regency Audio Library</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#library">Library</a>
+        <a href="#continue-section" id="nav-continue" class="hidden">Continue</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-wrap">
+          <svg class="icon-sm search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input type="search" id="search-input" placeholder="Search stories..." aria-label="Search stories" />
+        </div>
+        <a href="https://www.youtube.com/@DukesHiddenHearts?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-youtube-outline">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+          </svg>
+          <span>Subscribe</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Featured Story -->
+    <section class="hero" id="hero-section">
+      <div class="hero-backdrop" id="hero-backdrop"></div>
+      <div class="hero-vignette"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="gold-dot"></span>
+            <span>Most Popular Story &middot; Listener Favorite</span>
+          </div>
+          <h1 id="hero-title" class="hero-title">Loading library...</h1>
+          <div class="hero-meta" id="hero-meta"></div>
+          <p id="hero-synopsis" class="hero-synopsis"></p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="hero-play-btn">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v14l11-7-11-7z"/>
+              </svg>
+              <span>Listen Now</span>
+            </button>
+            <button type="button" class="btn btn-secondary btn-lg" id="hero-read-btn">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              <span>Read Along</span>
+            </button>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg" id="hero-yt-btn">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+              </svg>
+              <span>Watch on YouTube</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap">
+          <div class="hero-cover-frame" id="hero-cover-trigger" role="button" tabindex="0" aria-label="Play featured story">
+            <img id="hero-thumb" src="" alt="Featured story artwork" />
+            <div class="hero-cover-play">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v14l11-7-11-7z"/>
+              </svg>
+            </div>
+            <span class="hero-duration-pill" id="hero-duration">1:01:37</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Stats Strip -->
+      <div class="container">
+        <div class="stats-strip" id="stats-strip">
+          <div class="stat-item">
+            <span class="stat-value" id="stat-count">16</span>
+            <span class="stat-label">Full-Length Stories</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value" id="stat-hours">16+ hrs</span>
+            <span class="stat-label">Candlelit Audio</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">Sleep Timer</span>
+            <span class="stat-label">Screen-Off Ready</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-value">Read-Along</span>
+            <span class="stat-label">Full Scripts Included</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Continue Listening Section (Shown when user has progress) -->
+    <section class="section hidden" id="continue-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Pick Up Where You Left Off</p>
+            <h2 class="section-title">Continue Listening</h2>
+          </div>
+        </div>
+        <div class="continue-rail" id="continue-rail"></div>
+      </div>
+    </section>
+
+    <!-- Main Story Library -->
+    <section class="section" id="library">
+      <div class="container">
+        <div class="section-head library-head">
+          <div>
+            <p class="section-kicker">The Royal Archive</p>
+            <h2 class="section-title">Audio Story Collection</h2>
+          </div>
+          <div class="sort-wrap">
+            <label for="sort-select" class="sr-only">Sort stories</label>
+            <select id="sort-select" class="sort-select">
+              <option value="newest">Newest Releases</option>
+              <option value="oldest">Oldest First</option>
+              <option value="longest">Longest Stories</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Trope Filter Pills -->
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filter stories by trope"></div>
+
+        <!-- Story Cards Grid -->
+        <div class="story-grid" id="story-grid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="empty-state">
+          <p class="empty-title">No stories match your selection.</p>
+          <p class="empty-sub">Try clearing your search or choosing another Regency trope.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Show All Stories</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & YouTube Channel CTA -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-banner-wrap">
+            <img src="assets/brand/banner.jpg?v=2" alt="Dukes & Hidden Hearts Banner" class="about-banner" />
+            <div class="about-banner-fade"></div>
+          </div>
+          <div class="about-body">
+            <img src="assets/brand/logo.png?v=2" alt="Dukes & Hidden Hearts Crest" class="about-crest" />
+            <p class="section-kicker">Official Audio Companion</p>
+            <h2 class="about-title">Where Every Secret Hides a Love Story</h2>
+            <p class="about-desc" id="about-bio">
+              Step into the romantic world of 19th-century English aristocracy, where powerful dukes, courageous heroines, and noble families face unexpected love, betrayal, heartbreak, and second chances.
+            </p>
+            <div class="about-actions">
+              <a href="https://www.youtube.com/@DukesHiddenHearts?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                </svg>
+                <span>Subscribe on YouTube (@DukesHiddenHearts)</span>
+              </a>
+              <a href="https://www.youtube.com/@DukesHiddenHearts/videos" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+                Browse All Videos
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand/logo.png?v=2" alt="Crest" class="footer-logo" />
+        <span>&copy; 2026 Dukes &amp; Hidden Hearts. All stories are original historical fiction created for entertainment.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#library">Library</a>
+        <a href="https://www.youtube.com/@DukesHiddenHearts" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Story Detail & Read-Along Modal -->
+  <div class="modal-backdrop hidden" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-topbar">
+        <div class="modal-topbar-left">
+          <span class="badge badge-gold" id="modal-ep-badge">Episode 24</span>
+          <span class="modal-reading-meta" id="modal-word-meta"></span>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="Close story viewer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-scroll" id="modal-scroll">
+        <div class="modal-hero">
+          <img id="modal-thumb" src="" alt="" class="modal-cover" />
+          <div class="modal-info">
+            <div class="trope-row" id="modal-tropes"></div>
+            <h2 id="modal-title" class="modal-title"></h2>
+            <p id="modal-synopsis" class="modal-synopsis"></p>
+            <div class="modal-actions">
+              <button type="button" class="btn btn-primary" id="modal-play-btn">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                <span id="modal-play-label">Listen Audio</span>
+              </button>
+              <button type="button" class="btn btn-secondary hidden" id="modal-embed-yt-btn">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+                <span>Watch Video Here</span>
+              </button>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost hidden" id="modal-yt-link">
+                Open on YouTube &nearr;
+              </a>
+              <button type="button" class="btn btn-ghost" id="modal-fav-btn">
+                <span id="modal-fav-icon">&#9825;</span>
+                <span id="modal-fav-text">Save</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Optional Embedded YouTube Player -->
+        <div class="yt-embed-wrap hidden" id="yt-embed-wrap">
+          <div class="yt-embed-ratio" id="yt-embed-container"></div>
+        </div>
+
+        <!-- Read-Along Novel Reader -->
+        <div class="reader-section" id="reader-section">
+          <div class="reader-toolbar">
+            <div class="reader-toolbar-title">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              <span>Read-Along Manuscript</span>
+            </div>
+            <div class="reader-controls">
+              <div class="theme-pills" role="group" aria-label="Reading theme">
+                <button type="button" class="theme-pill active" data-theme="dark">Candlelight</button>
+                <button type="button" class="theme-pill" data-theme="sepia">Sepia</button>
+                <button type="button" class="theme-pill" data-theme="light">Parchment</button>
+              </div>
+              <div class="font-size-controls">
+                <button type="button" class="mini-btn" id="font-dec" aria-label="Decrease text size">A&minus;</button>
+                <button type="button" class="mini-btn" id="font-inc" aria-label="Increase text size">A+</button>
+              </div>
+            </div>
+          </div>
+          <article class="reader-body theme-dark" id="reader-body">
+            <p class="reader-loading">Loading manuscript...</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Persistent Bottom Audio Player -->
+  <aside class="audio-player hidden" id="audio-player" aria-label="Audio Player">
+    <audio id="audio-el" preload="metadata"></audio>
+
+    <div class="player-inner">
+      <!-- Left: Now Playing Info -->
+      <div class="player-info" id="player-open-story" role="button" tabindex="0" title="Open Read-Along Manuscript">
+        <img id="player-thumb" src="" alt="" class="player-thumb" />
+        <div class="player-meta">
+          <span class="player-title" id="player-title">Select a story</span>
+          <span class="player-sub" id="player-sub">Dukes &amp; Hidden Hearts</span>
+        </div>
+      </div>
+
+      <!-- Center: Transport & Timeline -->
+      <div class="player-center">
+        <div class="player-controls">
+          <button type="button" class="ctrl-btn" id="btn-back-15" aria-label="Rewind 15 seconds" title="Back 15s">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+              <path d="M3 3v5h5"></path>
+            </svg>
+            <span class="ctrl-badge">15</span>
+          </button>
+
+          <button type="button" class="play-circle-btn" id="btn-play-pause" aria-label="Play or pause">
+            <svg id="icon-play" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M8 5.14v14l11-7-11-7z"/>
+            </svg>
+            <svg id="icon-pause" class="hidden" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+              <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+            </svg>
+          </button>
+
+          <button type="button" class="ctrl-btn" id="btn-fwd-15" aria-label="Forward 15 seconds" title="Forward 15s">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12a9 9 0 1 1-3-6.7L21 8"></path>
+              <path d="M21 3v5h-5"></path>
+            </svg>
+            <span class="ctrl-badge">15</span>
+          </button>
+        </div>
+
+        <div class="player-timeline">
+          <span class="time-label" id="time-current">0:00</span>
+          <input type="range" id="seek-bar" class="seek-bar" min="0" max="100" value="0" step="0.1" aria-label="Seek audio position" />
+          <span class="time-label" id="time-total">0:00</span>
+        </div>
+      </div>
+
+      <!-- Right: Speed, Sleep Timer, Read-Along, Volume -->
+      <div class="player-extras">
+        <button type="button" class="pill-ctrl" id="btn-speed" title="Playback Speed">1.0&times;</button>
+
+        <div class="sleep-wrap">
+          <button type="button" class="pill-ctrl" id="btn-sleep" title="Sleep Timer">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="sleep-label">Sleep</span>
+          </button>
+          <div class="sleep-menu hidden" id="sleep-menu" role="menu">
+            <div class="sleep-menu-title">Sleep Timer</div>
+            <button type="button" data-minutes="0">Off</button>
+            <button type="button" data-minutes="15">15 minutes</button>
+            <button type="button" data-minutes="30">30 minutes</button>
+            <button type="button" data-minutes="45">45 minutes</button>
+            <button type="button" data-minutes="60">60 minutes</button>
+            <button type="button" data-minutes="end">End of story</button>
+          </div>
+        </div>
+
+        <button type="button" class="pill-ctrl" id="btn-player-read" title="Open Read-Along">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span class="hide-sm">Read</span>
+        </button>
+
+        <a href="#" target="_blank" rel="noopener noreferrer" class="pill-ctrl hidden" id="btn-player-yt" title="Watch on YouTube">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+          </svg>
+        </a>
+
+        <div class="volume-wrap hide-md">
+          <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <input type="range" id="volume-bar" class="volume-bar" min="0" max="1" step="0.02" value="1" aria-label="Volume" />
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
