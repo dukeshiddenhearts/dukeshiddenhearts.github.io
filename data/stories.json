@@ -1,0 +1,351 @@
+{
+  "channel": {
+    "name": "Dukes & Hidden Hearts",
+    "handle": "@DukesHiddenHearts",
+    "youtubeUrl": "https://www.youtube.com/@DukesHiddenHearts",
+    "subscribeUrl": "https://www.youtube.com/@DukesHiddenHearts?sub_confirmation=1",
+    "tagline": "Where every secret hides a love story.",
+    "bio": "Step into the romantic world of 19th-century English aristocracy, where powerful dukes, courageous heroines, and noble families face unexpected love, betrayal, heartbreak, and second chances. All stories are original historical fiction crafted for cozy evening listening.",
+    "logo": "assets/brand/logo.png",
+    "banner": "assets/brand/banner.jpg"
+  },
+  "stories": [
+    {
+      "id": "vid25",
+      "episode": 16,
+      "sourceNum": 25,
+      "title": "“Enjoy Your New Love With Your Mistress,” She Told the Duke—Then Left Him Forever",
+      "synopsis": "My wife laid a broken roof slate on my breakfast plate and asked me which woman I intended to keep dry that winter. The slate had come from a tenant cottage on the southern edge of my estate.",
+      "tropes": [
+        "Betrayal & Revenge",
+        "Arranged Marriage"
+      ],
+      "status": "early_access",
+      "featured": false,
+      "durationSeconds": 3745,
+      "durationLabel": "1:02:25",
+      "wordCount": 11484,
+      "audioUrl": "assets/audio/vid25.m4a",
+      "thumbUrl": "assets/thumbs/vid25.jpg",
+      "scriptUrl": "data/scripts/vid25.json",
+      "youtubeUrl": "",
+      "youtubeId": ""
+    },
+    {
+      "id": "vid24",
+      "episode": 15,
+      "sourceNum": 24,
+      "title": "The Duke Said His Wife Meant Nothing—Then She Exposed His Best Friend’s Forged Letter at the Ball",
+      "synopsis": "My wife held a forged letter above her head while two hundred people waited to hear whether I would call her a liar.",
+      "tropes": [
+        "Betrayal & Revenge",
+        "Arranged Marriage"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3696,
+      "durationLabel": "1:01:36",
+      "wordCount": 11438,
+      "audioUrl": "assets/audio/vid24.m4a",
+      "thumbUrl": "assets/thumbs/vid24.jpg",
+      "scriptUrl": "data/scripts/vid24.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kDzHdSXUaIg",
+      "youtubeId": "kDzHdSXUaIg"
+    },
+    {
+      "id": "vid23",
+      "episode": 14,
+      "sourceNum": 23,
+      "title": "They Told the Duke the Heiress Was Dead—Then She Appeared at the Garden Covered in Blood",
+      "synopsis": "At eleven minutes past midnight, Lord Laurence Vale asked me to certify his sister's signature on a document that would make him rich. His sister, he assured me, had just been killed by highwaymen.",
+      "tropes": [
+        "Hidden Identity",
+        "Betrayal & Revenge"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3677,
+      "durationLabel": "1:01:17",
+      "wordCount": 11393,
+      "audioUrl": "assets/audio/vid23.m4a",
+      "thumbUrl": "assets/thumbs/vid23.jpg",
+      "scriptUrl": "data/scripts/vid23.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hNASOjhWuxY",
+      "youtubeId": "hNASOjhWuxY"
+    },
+    {
+      "id": "vid22",
+      "episode": 13,
+      "sourceNum": 22,
+      "title": "She Tried To Run Away To Hide The Truth — But The Duke Saw The Bruises On Her Skin",
+      "synopsis": "The warning was written on the back of a feed invoice and tucked beneath the strap of my carriage lantern: Do not take the eastern road on Friday. I recognized the handwriting before I understood the message.",
+      "tropes": [
+        "Maid & Governess",
+        "Hidden Identity"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3690,
+      "durationLabel": "1:01:30",
+      "wordCount": 11391,
+      "audioUrl": "assets/audio/vid22.m4a",
+      "thumbUrl": "assets/thumbs/vid22.jpg",
+      "scriptUrl": "data/scripts/vid22.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zBfNbdklOG8",
+      "youtubeId": "zBfNbdklOG8"
+    },
+    {
+      "id": "vid21",
+      "episode": 12,
+      "sourceNum": 21,
+      "title": "The Duke Returned After 5 Years to Leave His Wife—Then a Little Boy Asked, “Are You My Father?”",
+      "synopsis": "\"Will seven pennies be enough to make you leave Mama alone?\" The little boy thrust his coins toward me before I had crossed the threshold of Aldercombe. I had come to end a marriage abandoned five years earlier.",
+      "tropes": [
+        "Secret Child & Reunion",
+        "Arranged Marriage"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3708,
+      "durationLabel": "1:01:48",
+      "wordCount": 11499,
+      "audioUrl": "assets/audio/vid21.m4a",
+      "thumbUrl": "assets/thumbs/vid21.jpg",
+      "scriptUrl": "data/scripts/vid21.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ei3m0QR7znI",
+      "youtubeId": "ei3m0QR7znI"
+    },
+    {
+      "id": "vid20",
+      "episode": 11,
+      "sourceNum": 20,
+      "title": "The Duke Found a “Dying” Governess on Christmas Eve—Then Her Secret Exposed a Viscount",
+      "synopsis": "The first thing I noticed on Christmas Eve was a child's arithmetic slate lying face down beside the Hampshire turnpike. Holly cut for the village church lay scattered in the freezing mud, and rain had turned to sleet before sunset.",
+      "tropes": [
+        "Christmas & Winter",
+        "Maid & Governess",
+        "Hidden Identity"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3691,
+      "durationLabel": "1:01:31",
+      "wordCount": 11488,
+      "audioUrl": "assets/audio/vid20.m4a",
+      "thumbUrl": "assets/thumbs/vid20.jpg",
+      "scriptUrl": "data/scripts/vid20.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JsGyvvBwK-0",
+      "youtubeId": "JsGyvvBwK-0"
+    },
+    {
+      "id": "vid19",
+      "episode": 10,
+      "sourceNum": 19,
+      "title": "The Wounded Duke Paid Her Father’s Debt—Then She Drew a Line Across Their Wedding Bed",
+      "synopsis": "On my wedding night, my bride drew a line down the middle of our bed with a silk ribbon and informed me that if I crossed it without permission, she would strike me with my own walking stick.",
+      "tropes": [
+        "Arranged Marriage"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3647,
+      "durationLabel": "1:00:47",
+      "wordCount": 11361,
+      "audioUrl": "assets/audio/vid19.m4a",
+      "thumbUrl": "assets/thumbs/vid19.jpg",
+      "scriptUrl": "data/scripts/vid19.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=wBbbR3xp_5g",
+      "youtubeId": "wBbbR3xp_5g"
+    },
+    {
+      "id": "vid18",
+      "episode": 9,
+      "sourceNum": 18,
+      "title": "The Duke Broke Open a Locked Room—Then Learned His Butler Had Kept The Maid There for Six Years",
+      "synopsis": "\"Throw that beggar child into the snow!\" the Dowager Duchess of Ravensworth said. \"Throw her out, Ashdown, and go with her, since you are so fond of lying to me under my own roof.\"",
+      "tropes": [
+        "Maid & Governess",
+        "Betrayal & Revenge"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3716,
+      "durationLabel": "1:01:56",
+      "wordCount": 17887,
+      "audioUrl": "assets/audio/vid18.m4a",
+      "thumbUrl": "assets/thumbs/vid18.jpg",
+      "scriptUrl": "data/scripts/vid18.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=fMn_E2oszWU",
+      "youtubeId": "fMn_E2oszWU"
+    },
+    {
+      "id": "vid17",
+      "episode": 8,
+      "sourceNum": 17,
+      "title": "She Kissed Me to Escape Her Arranged Marriage—Then They Announced I Was the Duke She Feared",
+      "synopsis": "The woman who kissed me beneath the terrace lanterns was trying to escape her future husband. Unfortunately for both of us, I was the future husband.",
+      "tropes": [
+        "Hidden Identity",
+        "Arranged Marriage"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3741,
+      "durationLabel": "1:02:21",
+      "wordCount": 11411,
+      "audioUrl": "assets/audio/vid17.m4a",
+      "thumbUrl": "assets/thumbs/vid17.jpg",
+      "scriptUrl": "data/scripts/vid17.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=pMB2auXuFIE",
+      "youtubeId": "pMB2auXuFIE"
+    },
+    {
+      "id": "vid16",
+      "episode": 7,
+      "sourceNum": 16,
+      "title": "The Duke Married a “Mute” Heiress for Her Fortune—On Their Wedding Night, She Asked for a Key",
+      "synopsis": "\"You broke it—you'll pay with your wages!\" the Countess of Pembury shouted at me. \"A year of them, every penny, and you will leave this house without a character.",
+      "tropes": [
+        "Arranged Marriage",
+        "Hidden Identity"
+      ],
+      "status": "published",
+      "featured": true,
+      "durationSeconds": 3567,
+      "durationLabel": "59:27",
+      "wordCount": 16457,
+      "audioUrl": "assets/audio/vid16.m4a",
+      "thumbUrl": "assets/thumbs/vid16.jpg",
+      "scriptUrl": "data/scripts/vid16.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=G48107S70ro",
+      "youtubeId": "G48107S70ro"
+    },
+    {
+      "id": "vid15",
+      "episode": 6,
+      "sourceNum": 15,
+      "title": "“Christmas in the Barn, Maid!” His Fiancée Ordered—The Duke Returned Early and Followed Her Tracks",
+      "synopsis": "\"Spend Christmas in the barn, maid,\" Lady Cecily Vane said. \"Since you are so fond of what belongs to other people, you may share the horses' straw. They will not mind a thief.\"",
+      "tropes": [
+        "Christmas & Winter",
+        "Maid & Governess",
+        "Betrayal & Revenge"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 4700,
+      "durationLabel": "1:18:20",
+      "wordCount": 16002,
+      "audioUrl": "assets/audio/vid15.m4a",
+      "thumbUrl": "assets/thumbs/vid15.jpg",
+      "scriptUrl": "data/scripts/vid15.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7IOXy_E-DA0",
+      "youtubeId": "7IOXy_E-DA0"
+    },
+    {
+      "id": "vid14",
+      "episode": 5,
+      "sourceNum": 14,
+      "title": "A Runaway Bride Hid in the Duke’s Carriage—Then He Recognized His Signature on Her Evidence",
+      "synopsis": "By the time I discovered the woman beneath my carriage seat, the man hunting her had already ordered the gates of the square closed. I knew because I had heard his voice through the rain while my coachman argued with a porter.",
+      "tropes": [
+        "Hidden Identity",
+        "Betrayal & Revenge"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3767,
+      "durationLabel": "1:02:47",
+      "wordCount": 11417,
+      "audioUrl": "assets/audio/vid14.m4a",
+      "thumbUrl": "assets/thumbs/vid14.jpg",
+      "scriptUrl": "data/scripts/vid14.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=HTin8EF6h7k",
+      "youtubeId": "HTin8EF6h7k"
+    },
+    {
+      "id": "vid13",
+      "episode": 4,
+      "sourceNum": 13,
+      "title": "His Daughter Called the Nanny “Mama”—The Duke Couldn’t Bear What He Heard",
+      "synopsis": "\"Just until she falls asleep,\" the Duke of Ashbourne said. \"You needn’t stay.\" I stood in the little sitting room with my shawl still folded over one arm. That morning, he had forbidden me to say goodnight to his daughter.",
+      "tropes": [
+        "Secret Child & Reunion",
+        "Maid & Governess"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3768,
+      "durationLabel": "1:02:48",
+      "wordCount": 12497,
+      "audioUrl": "assets/audio/vid13.m4a",
+      "thumbUrl": "assets/thumbs/vid13.jpg",
+      "scriptUrl": "data/scripts/vid13.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=M83KMI_HBAE",
+      "youtubeId": "M83KMI_HBAE"
+    },
+    {
+      "id": "vid12",
+      "episode": 3,
+      "sourceNum": 12,
+      "title": "The Duke Thought She Was an Honored Guest—Until the Maid Exposed the Wager at Dinner",
+      "synopsis": "I took off the borrowed pearls while the soup was still being served. Lady Arabella watched me across the table, her smile fixed, and asked whether the clasp was troubling me. I told her the necklace fitted perfectly.",
+      "tropes": [
+        "Maid & Governess",
+        "Betrayal & Revenge"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3716,
+      "durationLabel": "1:01:56",
+      "wordCount": 12195,
+      "audioUrl": "assets/audio/vid12.m4a",
+      "thumbUrl": "assets/thumbs/vid12.jpg",
+      "scriptUrl": "data/scripts/vid12.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ABAh_7HYPEs",
+      "youtubeId": "ABAh_7HYPEs"
+    },
+    {
+      "id": "vid11",
+      "episode": 2,
+      "sourceNum": 11,
+      "title": "She Burned the Bride's Priceless Silk Gown Before 40 Guests—Unaware the Cold Duke Knew Something",
+      "synopsis": "I set fire to the wedding skirt while the Duke of Wycliffe was still asking why the forbidden silk had been brought downstairs. For a moment the silk did nothing.",
+      "tropes": [
+        "Betrayal & Revenge",
+        "Arranged Marriage"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3892,
+      "durationLabel": "1:04:52",
+      "wordCount": 12692,
+      "audioUrl": "assets/audio/vid11.m4a",
+      "thumbUrl": "assets/thumbs/vid11.jpg",
+      "scriptUrl": "data/scripts/vid11.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zEVjlEwxhHQ",
+      "youtubeId": "zEVjlEwxhHQ"
+    },
+    {
+      "id": "vid5",
+      "episode": 1,
+      "sourceNum": 5,
+      "title": "The Duke Fired His Maid for Taking a Key—Hours Later, He Begged Her to Save His Village",
+      "synopsis": "By the time the Duke came looking for his key, the river had brought me a door. It came drifting sideways past the chapel steps, with its iron knocker striking every time the door turned. I recognized the green paint.",
+      "tropes": [
+        "Maid & Governess",
+        "Secret Child & Reunion"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3044,
+      "durationLabel": "50:44",
+      "wordCount": 12870,
+      "audioUrl": "assets/audio/vid5.m4a",
+      "thumbUrl": "assets/thumbs/vid5.jpg",
+      "scriptUrl": "data/scripts/vid5.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_WjQ8tA9Y4A",
+      "youtubeId": "_WjQ8tA9Y4A"
+    }
+  ]
+}
