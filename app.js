@@ -8,7 +8,7 @@
 
   const SPEEDS = [0.75, 1.0, 1.15, 1.25, 1.5, 2.0];
   const REMOTE_AUDIO_BASE =
-    "https://github.com/chithaodtnt-hub/dukes-hidden-hearts/releases/download/audio-v1/";
+    "https://github.com/dukeshiddenhearts/dukeshiddenhearts.github.io/releases/download/audio-v1/";
 
   function resolveAudioUrl(story) {
     if (!story?.audioUrl) return "";
