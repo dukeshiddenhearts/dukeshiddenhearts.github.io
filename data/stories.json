@@ -11,6 +11,91 @@
   },
   "stories": [
     {
+      "id": "vid29",
+      "episode": 20,
+      "sourceNum": 29,
+      "title": "A Runaway Bride Asked a Gardener to Hide Her—She Had No Idea He Was the Duke",
+      "synopsis": "A young woman in a grass-stained ivory wedding gown dropped over my southern orchard wall at half past nine on a bright October morning, landed squarely in a bed of late thyme, and ordered me to hide her before her uncle's hounds could reach the gate.",
+      "tropes": [
+        "Hidden Identity",
+        "Arranged Marriage"
+      ],
+      "status": "early_access",
+      "featured": false,
+      "durationSeconds": 4817,
+      "durationLabel": "1:20:17",
+      "wordCount": 14082,
+      "audioUrl": "assets/audio/vid29.m4a",
+      "thumbUrl": "assets/thumbs/vid29.jpg",
+      "scriptUrl": "data/scripts/vid29.json",
+      "youtubeUrl": "",
+      "youtubeId": ""
+    },
+    {
+      "id": "vid28",
+      "episode": 19,
+      "sourceNum": 28,
+      "title": "I Married a Mute Heiress to Save My Estate... Six Weeks Later, She Saved My Life at Sea",
+      "synopsis": "Two nights out from Hull, inside the lantern-lit saloon of The Northern Star, every gentleman at the captain's dinner table mistook my mute wife's silence for terror of the North Sea.",
+      "tropes": [
+        "Arranged Marriage",
+        "Hidden Identity"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3863,
+      "durationLabel": "1:04:23",
+      "wordCount": 11311,
+      "audioUrl": "assets/audio/vid28.m4a",
+      "thumbUrl": "assets/thumbs/vid28.jpg",
+      "scriptUrl": "data/scripts/vid28.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ENW9zL1jYgQ",
+      "youtubeId": "ENW9zL1jYgQ"
+    },
+    {
+      "id": "vid27",
+      "episode": 18,
+      "sourceNum": 27,
+      "title": "I Married a Mute Heiress for £60,000—Then Killers Came for Her on Our Wedding Night",
+      "synopsis": "I married the mute heiress Lydia Vance for sixty thousand pounds on a bitter January morning, believing her silence meant quiet obedience.",
+      "tropes": [
+        "Arranged Marriage",
+        "Hidden Identity",
+        "Betrayal & Revenge"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3809,
+      "durationLabel": "1:03:29",
+      "wordCount": 11150,
+      "audioUrl": "assets/audio/vid27.m4a",
+      "thumbUrl": "assets/thumbs/vid27.jpg",
+      "scriptUrl": "data/scripts/vid27.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=SLBorGv41D0",
+      "youtubeId": "SLBorGv41D0"
+    },
+    {
+      "id": "vid26",
+      "episode": 17,
+      "sourceNum": 26,
+      "title": "The Duke Married a Mute Heiress for £50,000—On Wedding Eve, She Refused to Remove Her Black Gloves",
+      "synopsis": "On the night of our wedding, my new duchess sat beside the bedchamber fire and refused to take off her black silk gloves.",
+      "tropes": [
+        "Arranged Marriage",
+        "Hidden Identity"
+      ],
+      "status": "published",
+      "featured": false,
+      "durationSeconds": 3888,
+      "durationLabel": "1:04:48",
+      "wordCount": 11326,
+      "audioUrl": "assets/audio/vid26.m4a",
+      "thumbUrl": "assets/thumbs/vid26.jpg",
+      "scriptUrl": "data/scripts/vid26.json",
+      "youtubeUrl": "https://www.youtube.com/watch?v=BwOFQuQWsUs",
+      "youtubeId": "BwOFQuQWsUs"
+    },
+    {
       "id": "vid25",
       "episode": 16,
       "sourceNum": 25,
@@ -20,7 +105,7 @@
         "Betrayal & Revenge",
         "Arranged Marriage"
       ],
-      "status": "early_access",
+      "status": "published",
       "featured": false,
       "durationSeconds": 3745,
       "durationLabel": "1:02:25",
@@ -28,8 +113,8 @@
       "audioUrl": "assets/audio/vid25.m4a",
       "thumbUrl": "assets/thumbs/vid25.jpg",
       "scriptUrl": "data/scripts/vid25.json",
-      "youtubeUrl": "",
-      "youtubeId": ""
+      "youtubeUrl": "https://www.youtube.com/watch?v=ycSAYz6RJRI",
+      "youtubeId": "ycSAYz6RJRI"
     },
     {
       "id": "vid24",
